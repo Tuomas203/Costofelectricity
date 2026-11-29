@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Cost of electricity</string>
+    <string name="cost_of_electricity">Cost of electricity</string>
+    <string name="consumption_in_kwh">Consumption in kWh</string>
+    <string name="price_kWh">Price/kWh %1$s</string>
+    <string name="vat_10">VAT 10%</string>
+    <string name="price">%1$s€</string>
+</resources>
